@@ -11,3 +11,4 @@ Hey there! This project is a super-fast Autocomplete and Spell-Checker engine wr
 ⏱️ Search Timer: Displays the exact execution time for every query down to fractions of a millisecond.
 
 🧹 Smart Input Handling: Ignores messy capitalization or spaces so the search never crashes.
+
